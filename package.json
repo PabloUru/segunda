@@ -2,28 +2,29 @@
   "name": "segunda",
   "version": "1.0.0",
   "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "dev": "servor src/ index.html 1234 --reload",
     "lint": "oxlint src/",
     "format": "oxfmt src/",
     "build": "echo Comando reservado",
-    "deploy": "echo Comando reservado"
+    "deploy": "gh-pages -d src/"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "oxfmt": "^0.59.0",
+    "oxlint": "^1.74.0",
+    "servor": "^4.0.2"
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
       "version": "^11.13.0",
       "onFail": "download"
     }
-  },
-  "type": "module",
-  "devDependencies": {
-    "oxfmt": "^0.59.0",
-    "oxlint": "^1.74.0",
-    "servor": "^4.0.2"
   }
 }
